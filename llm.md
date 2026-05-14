@@ -3,7 +3,7 @@
 這份 style guide 對應 `styles.css`，目標是讓之後產生任何 HTML 時，只要引入同一份 CSS，就能得到淡色系、簡單利落、可讀性穩定的基礎介面。
 
 ```html
-<link rel="stylesheet" href="./styles.css">
+<link rel="stylesheet" href="https://milkmidi.github.io/shared-styles/styles.css">
 ```
 
 ## Design Direction
