@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Light Minimal Style Preview</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="container section">
+      <header class="stack" style="max-width: 760px;">
+        <span class="badge">Style Preview</span>
+        <div>
+          <h1>淡色系介面樣式</h1>
+          <p class="lead">這份頁面用來預覽 `styles.css` 的基礎 HTML 元素、表單控制項、按鈕樣式與常用狀態。</p>
+        </div>
+        <div class="cluster">
+          <button type="button">Primary Action</button>
+          <button type="button" class="button-secondary">Secondary</button>
+          <button type="button" class="button-ghost">Ghost</button>
+          <button type="button" class="button-danger">Danger</button>
+        </div>
+      </header>
+
+      <hr>
+
+      <section class="section" style="padding-top: 0;">
+        <h2>Form Elements</h2>
+        <div class="card">
+          <form class="stack">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Milkmidi">
+              <p class="help-text">一般文字輸入框，包含 hover 與 focus 狀態。</p>
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="hello@example.com">
+            </div>
+
+            <div class="field">
+              <label for="role">Role</label>
+              <select id="role" name="role">
+                <option>Frontend Engineer</option>
+                <option>Designer</option>
+                <option>Product Manager</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Write something concise..."></textarea>
+            </div>
+
+            <div class="field">
+              <label for="invalid-email">Invalid State</label>
+              <input id="invalid-email" type="email" value="not-an-email" aria-invalid="true">
+              <p class="error-text">Please enter a valid email address.</p>
+            </div>
+
+            <div class="cluster">
+              <label class="field-inline">
+                <input type="checkbox" checked>
+                Receive updates
+              </label>
+              <label class="field-inline">
+                <input type="radio" name="plan" checked>
+                Basic
+              </label>
+              <label class="field-inline">
+                <input type="radio" name="plan">
+                Pro
+              </label>
+            </div>
+
+            <div class="cluster">
+              <button type="submit">Submit</button>
+              <button type="reset" class="button-secondary">Reset</button>
+              <button type="button" disabled>Disabled</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Content Blocks</h2>
+        <div class="stack">
+          <p class="alert">資料已成功儲存。這是一般提示狀態。</p>
+          <p class="alert alert-danger">無法完成操作。這是錯誤或危險狀態。</p>
+
+          <div class="card">
+            <h3>Simple Card</h3>
+            <p>卡片用於獨立內容，例如表單區塊、摘要、設定群組。圓角保持簡潔，陰影很輕。</p>
+            <div class="cluster">
+              <span class="badge">Active</span>
+              <span class="badge">Primary #00d68f</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Table</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Project</th>
+              <th>Status</th>
+              <th>Owner</th>
+              <th>Updated</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Design System</td>
+              <td><span class="badge">Active</span></td>
+              <td>Milkmidi</td>
+              <td>Today</td>
+            </tr>
+            <tr>
+              <td>HTML Template</td>
+              <td><span class="badge">Draft</span></td>
+              <td>Frontend</td>
+              <td>Yesterday</td>
+            </tr>
+            <tr>
+              <td>Form Flow</td>
+              <td><span class="badge">Ready</span></td>
+              <td>Product</td>
+              <td>This week</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </body>
+</html>
